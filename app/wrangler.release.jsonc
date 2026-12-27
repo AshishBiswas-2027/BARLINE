@@ -1,0 +1,8 @@
+// The public release: static files only. No Worker code, no AI, no database, no secret. Free plan.
+// The older trial (wrangler.jsonc, boq-review-trial) is another deployment and is not touched by this file.
+{
+  "name": "barline",
+  "compatibility_date": "2026-09-01",
+  "assets": { "directory": "./dist" },
+  "preview_urls": false
+}

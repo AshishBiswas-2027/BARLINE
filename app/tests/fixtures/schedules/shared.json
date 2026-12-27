@@ -1,0 +1,188 @@
+{
+ "sources": [
+  {
+   "id": "S",
+   "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "fileName": "invented.pdf",
+   "sheets": [
+    {
+     "page": 1,
+     "sheet": "X-1",
+     "revision": "0"
+    }
+   ]
+  }
+ ],
+ "fields": [
+  {
+   "id": "type:every footing.cover",
+   "owner": "type:every footing",
+   "name": "cover",
+   "unit": "mm",
+   "value": 60,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      210,
+      10,
+      220,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "text",
+     "version": "1",
+     "raw": "60",
+     "value": 60
+    }
+   ],
+   "failedChecks": [
+    "Invented"
+   ],
+   "issue": "assumption",
+   "blocking": true,
+   "status": "needs-review"
+  },
+  {
+   "id": "type:every footing.endLeg",
+   "owner": "type:every footing",
+   "name": "endLeg",
+   "unit": "mm",
+   "value": 150,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      210,
+      10,
+      220,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "text",
+     "version": "1",
+     "raw": "150",
+     "value": 150
+    }
+   ],
+   "failedChecks": [
+    "Invented"
+   ],
+   "issue": "assumption",
+   "blocking": true,
+   "status": "needs-review"
+  },
+  {
+   "id": "type:every column.cover",
+   "owner": "type:every column",
+   "name": "cover",
+   "unit": "mm",
+   "value": 45,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      210,
+      10,
+      220,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "text",
+     "version": "1",
+     "raw": "45",
+     "value": 45
+    }
+   ],
+   "failedChecks": [
+    "Invented"
+   ],
+   "issue": "assumption",
+   "blocking": true,
+   "status": "needs-review"
+  },
+  {
+   "id": "type:every column.height",
+   "owner": "type:every column",
+   "name": "height",
+   "unit": "mm",
+   "value": 3300,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      210,
+      10,
+      220,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "text",
+     "version": "1",
+     "raw": "3300",
+     "value": 3300
+    }
+   ],
+   "failedChecks": [
+    "Invented"
+   ],
+   "issue": "assumption",
+   "blocking": true,
+   "status": "needs-review"
+  },
+  {
+   "id": "type:every column.innerTies",
+   "owner": "type:every column",
+   "name": "innerTies",
+   "unit": "nos",
+   "value": 1,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      210,
+      10,
+      220,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "text",
+     "version": "1",
+     "raw": "1",
+     "value": 1
+    }
+   ],
+   "failedChecks": [
+    "Invented"
+   ],
+   "issue": "assumption",
+   "blocking": true,
+   "status": "needs-review"
+  }
+ ]
+}

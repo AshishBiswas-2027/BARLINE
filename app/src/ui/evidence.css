@@ -1,0 +1,8 @@
+.keys dl { margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: .2rem 1rem; padding-bottom: .6rem; }
+.keys dl div { display: flex; gap: .6rem; }
+.keys dt { min-width: 5.5rem; }
+.keys dd { margin: 0; color: var(--ink-2); }
+kbd { padding: 0 .35rem; border: 1px solid var(--line-2); border-radius: var(--r); font: .86rem var(--din); }
+.tabs.slot { flex-wrap: wrap; align-items: center; }
+.tabs.slot .hint { flex-basis: 100%; padding-top: .3rem; }
+.place-note { min-height: 2.1rem; font-size: .93rem; }

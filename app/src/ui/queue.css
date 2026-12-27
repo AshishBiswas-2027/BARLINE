@@ -1,0 +1,32 @@
+/* Risk queue */
+.queue .why { white-space: nowrap; font-size: inherit; }
+.queue .next-open { white-space: nowrap; font-weight: 600; }
+.queue .tabs { flex-wrap: wrap; }
+.queue tr.last > *:first-child { box-shadow: inset 3px 0 0 var(--act); }
+.queue .whyrow > td { background: #f7f9fa; }
+.queue .whyrow dl { display: grid; gap: .35rem; margin: 0; }
+.queue .whyrow dl > div { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: .75rem; }
+.queue .whyrow dt { color: var(--ink-2); }
+.queue .whyrow dd { margin: 0; max-width: 95ch; overflow-wrap: anywhere; }
+.queue .parked { margin-top: .2rem; }
+.queue .how, .queue .register-check { border: 0; }
+.queue .how summary { padding: 0; font-weight: 400; color: var(--act); }
+.queue .how .notes { margin-top: .4rem; max-width: 95ch; }
+.queue .moved { display: grid; gap: .35rem; padding: .6rem .8rem; background: var(--wash); border-left: 3px solid var(--act); }
+.queue .moved ul { margin: 0; padding-left: 1.1rem; }
+.queue .light { display: grid; gap: .5rem; }
+.queue .light p, .queue .settled th small { max-width: 95ch; }
+@media (max-width: 860px) {
+  .queue .whyrow td[colspan] { grid-column: 1 / -1; }
+  .queue .whyrow dl > div { grid-template-columns: 1fr; gap: 0; }
+  .queue .tabs { margin-left: 0; }
+}
+
+/* One thing to do first; the finer filters open on request */
+.queue .start-next { min-height: 44px; padding: 0 1.3rem; }
+.queue .bar-head { align-items: center; }
+.more-filters { border: 0; }
+.more-filters summary { padding: .4rem 0; color: var(--act); }
+.more-filters[open] { flex-basis: 100%; order: 9; }
+.more-filters > div { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; padding: .8rem 1rem; background: var(--desk); }
+.queue .list.work thead th { font-size: .86rem; }

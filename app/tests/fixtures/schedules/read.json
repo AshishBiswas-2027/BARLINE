@@ -1,0 +1,940 @@
+{
+ "note": "Invented values. Not from any project.",
+ "types": [
+  {
+   "id": "type:F1",
+   "kind": "footing"
+  },
+  {
+   "id": "type:F2",
+   "kind": "footing"
+  },
+  {
+   "id": "type:C1",
+   "kind": "column"
+  },
+  {
+   "id": "type:C2",
+   "kind": "column"
+  },
+  {
+   "id": "type:C3",
+   "kind": "column"
+  },
+  {
+   "id": "type:C4",
+   "kind": "column"
+  }
+ ],
+ "members": [
+  {
+   "id": "F1#1",
+   "kind": "footing",
+   "typeId": "type:F1",
+   "place": "plan 1,1",
+   "inScope": true,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      111,
+      10,
+      121,
+      20
+     ],
+     "role": "value"
+    }
+   ]
+  },
+  {
+   "id": "F1#2",
+   "kind": "footing",
+   "typeId": "type:F1",
+   "place": "plan 2,1",
+   "inScope": true,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      112,
+      10,
+      122,
+      20
+     ],
+     "role": "value"
+    }
+   ]
+  },
+  {
+   "id": "F1#3",
+   "kind": "footing",
+   "typeId": "type:F1",
+   "place": "plan 3,1",
+   "inScope": true,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      113,
+      10,
+      123,
+      20
+     ],
+     "role": "value"
+    }
+   ]
+  },
+  {
+   "id": "F2#1",
+   "kind": "footing",
+   "typeId": "type:F2",
+   "place": "plan 4,1",
+   "inScope": true,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      114,
+      10,
+      124,
+      20
+     ],
+     "role": "value"
+    }
+   ]
+  },
+  {
+   "id": "C1#1",
+   "kind": "column",
+   "typeId": "type:C1",
+   "place": "plan 5,1",
+   "inScope": true,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      115,
+      10,
+      125,
+      20
+     ],
+     "role": "value"
+    }
+   ]
+  },
+  {
+   "id": "C1#2",
+   "kind": "column",
+   "typeId": "type:C1",
+   "place": "plan 6,1",
+   "inScope": true,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      116,
+      10,
+      126,
+      20
+     ],
+     "role": "value"
+    }
+   ]
+  },
+  {
+   "id": "C2#1",
+   "kind": "column",
+   "typeId": "type:C2",
+   "place": "plan 7,1",
+   "inScope": true,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      117,
+      10,
+      127,
+      20
+     ],
+     "role": "value"
+    }
+   ]
+  },
+  {
+   "id": "C3#1",
+   "kind": "column",
+   "typeId": "type:C3",
+   "place": "plan 8,1",
+   "inScope": true,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      118,
+      10,
+      128,
+      20
+     ],
+     "role": "value"
+    }
+   ]
+  },
+  {
+   "id": "C4#1",
+   "kind": "column",
+   "typeId": "type:C4",
+   "place": "plan 9,1",
+   "inScope": true,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      119,
+      10,
+      129,
+      20
+     ],
+     "role": "value"
+    }
+   ]
+  }
+ ],
+ "fields": [
+  {
+   "id": "type:F1.size",
+   "owner": "type:F1",
+   "name": "size",
+   "unit": "text",
+   "blocking": true,
+   "value": "1600x2400",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      11,
+      10,
+      21,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "1600x2400",
+     "value": "1600x2400"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:F1.depth",
+   "owner": "type:F1",
+   "name": "depth",
+   "unit": "mm",
+   "blocking": true,
+   "value": 450,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      12,
+      10,
+      22,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "450",
+     "value": 450
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:F1.steelParallelB",
+   "owner": "type:F1",
+   "name": "steelParallelB",
+   "unit": "text",
+   "blocking": true,
+   "value": "12@125",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      13,
+      10,
+      23,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "12@125",
+     "value": "12@125"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:F1.steelParallelL",
+   "owner": "type:F1",
+   "name": "steelParallelL",
+   "unit": "text",
+   "blocking": true,
+   "value": "16@150",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      14,
+      10,
+      24,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "16@150",
+     "value": "16@150"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:F2.size",
+   "owner": "type:F2",
+   "name": "size",
+   "unit": "text",
+   "blocking": true,
+   "value": "1450x1450",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      15,
+      10,
+      25,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "1450x1450",
+     "value": "1450x1450"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:F2.depth",
+   "owner": "type:F2",
+   "name": "depth",
+   "unit": "mm",
+   "blocking": true,
+   "value": 400,
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      16,
+      10,
+      26,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "400",
+     "value": 400
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:F2.steelParallelB",
+   "owner": "type:F2",
+   "name": "steelParallelB",
+   "unit": "text",
+   "blocking": true,
+   "value": "10@175",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      17,
+      10,
+      27,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "10@175",
+     "value": "10@175"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:F2.steelParallelL",
+   "owner": "type:F2",
+   "name": "steelParallelL",
+   "unit": "text",
+   "blocking": true,
+   "value": "10@175",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      18,
+      10,
+      28,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "10@175",
+     "value": "10@175"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C1.size",
+   "owner": "type:C1",
+   "name": "size",
+   "unit": "text",
+   "blocking": true,
+   "value": "350x650",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      19,
+      10,
+      29,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "350x650",
+     "value": "350x650"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C1.bars",
+   "owner": "type:C1",
+   "name": "bars",
+   "unit": "text",
+   "blocking": true,
+   "value": "4-25+8-16",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      20,
+      10,
+      30,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "4-25+8-16",
+     "value": "4-25+8-16"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C1.rings",
+   "owner": "type:C1",
+   "name": "rings",
+   "unit": "text",
+   "blocking": true,
+   "value": "8 6@75+@175+6@75C/C",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      21,
+      10,
+      31,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "8 6@75+@175+6@75C/C",
+     "value": "8 6@75+@175+6@75C/C"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C1.ringSets",
+   "owner": "type:C1",
+   "name": "ringSets",
+   "unit": "text",
+   "blocking": true,
+   "value": "3+1",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      22,
+      10,
+      32,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "3+1",
+     "value": "3+1"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C2.size",
+   "owner": "type:C2",
+   "name": "size",
+   "unit": "text",
+   "blocking": true,
+   "value": "400x400",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      23,
+      10,
+      33,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "400x400",
+     "value": "400x400"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C2.bars",
+   "owner": "type:C2",
+   "name": "bars",
+   "unit": "text",
+   "blocking": true,
+   "value": "8-20",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      24,
+      10,
+      34,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "8-20",
+     "value": "8-20"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C2.rings",
+   "owner": "type:C2",
+   "name": "rings",
+   "unit": "text",
+   "blocking": true,
+   "value": "10 4@100+@140+4@100",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      25,
+      10,
+      35,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "10 4@100+@140+4@100",
+     "value": "10 4@100+@140+4@100"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C2.ringSets",
+   "owner": "type:C2",
+   "name": "ringSets",
+   "unit": "text",
+   "blocking": true,
+   "value": "1+2",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      26,
+      10,
+      36,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "1+2",
+     "value": "1+2"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C3.size",
+   "owner": "type:C3",
+   "name": "size",
+   "unit": "text",
+   "blocking": true,
+   "value": null,
+   "evidence": [],
+   "readings": [],
+   "failedChecks": [],
+   "status": "needs-review",
+   "issue": "missing",
+   "evidenceGap": "not read"
+  },
+  {
+   "id": "type:C3.bars",
+   "owner": "type:C3",
+   "name": "bars",
+   "unit": "text",
+   "blocking": true,
+   "value": "6-20",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      28,
+      10,
+      38,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "6-20",
+     "value": "6-20"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C3.rings",
+   "owner": "type:C3",
+   "name": "rings",
+   "unit": "text",
+   "blocking": true,
+   "value": "8@125",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      29,
+      10,
+      39,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "8@125",
+     "value": "8@125"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C3.ringSets",
+   "owner": "type:C3",
+   "name": "ringSets",
+   "unit": "text",
+   "blocking": true,
+   "value": "2+0",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      30,
+      10,
+      40,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "2+0",
+     "value": "2+0"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C4.size",
+   "owner": "type:C4",
+   "name": "size",
+   "unit": "text",
+   "blocking": true,
+   "value": "300x500",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      31,
+      10,
+      41,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "300x500",
+     "value": "300x500"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C4.bars",
+   "owner": "type:C4",
+   "name": "bars",
+   "unit": "text",
+   "blocking": true,
+   "value": "6-16",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      32,
+      10,
+      42,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "6-16",
+     "value": "6-16"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C4.rings",
+   "owner": "type:C4",
+   "name": "rings",
+   "unit": "text",
+   "blocking": true,
+   "value": "8 6@75+@175+6@75",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      33,
+      10,
+      43,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "8 6@75+@175+6@75",
+     "value": "8 6@75+@175+6@75"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  },
+  {
+   "id": "type:C4.ringSets",
+   "owner": "type:C4",
+   "name": "ringSets",
+   "unit": "text",
+   "blocking": true,
+   "value": "2+1",
+   "evidence": [
+    {
+     "source": "S",
+     "page": 1,
+     "rect": [
+      34,
+      10,
+      44,
+      20
+     ],
+     "role": "value"
+    }
+   ],
+   "readings": [
+    {
+     "method": "vector",
+     "version": "1",
+     "raw": "2+1",
+     "value": "2+1"
+    }
+   ],
+   "failedChecks": [],
+   "status": "extracted"
+  }
+ ]
+}

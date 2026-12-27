@@ -1,0 +1,51 @@
+{
+ "footingEnds": "right-angle",
+ "columnCoverTo": "tie",
+ "bendRadius": {
+  "choices": [
+   {
+    "times": 2,
+    "source": "invented"
+   },
+   {
+    "times": 3,
+    "source": "invented"
+   }
+  ],
+  "issue": "assumption",
+  "evidence": [],
+  "note": "invented"
+ },
+ "hookTail": {
+  "choices": [
+   {
+    "times": 7,
+    "source": "invented",
+    "atLeastMm": 65
+   },
+   {
+    "times": 9,
+    "source": "invented"
+   }
+  ],
+  "issue": "assumption",
+  "evidence": [],
+  "note": "invented"
+ },
+ "columnLap": {
+  "choices": [
+   {
+    "times": 45,
+    "source": "invented"
+   },
+   {
+    "times": 40,
+    "source": "invented"
+   }
+  ],
+  "issue": "assumption",
+  "evidence": [],
+  "note": "invented"
+ },
+ "endZoneCounts": "spaces"
+}

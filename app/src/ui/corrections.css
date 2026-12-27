@@ -1,0 +1,12 @@
+.corrections { gap: 1.25rem; }
+.corrections h2 small { display: block; margin-top: .15rem; font-family: var(--text); }
+.ready-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1rem; align-items: start; }
+.ready-grid > section { display: grid; gap: .6rem; min-width: 0; padding: .9rem 0; border-top: 1.5px solid var(--ink); }
+.ready-grid .actions { justify-self: start; }
+.corrections > section:not(.verdict) { display: grid; gap: .6rem; min-width: 0; }
+.rows { margin: 0; padding: 0; list-style: none; }
+.rows li { padding: .45rem 0; border-top: 1px solid var(--line); }
+.rows small a { font-size: inherit; }
+.ready-grid .accept { border: 0; padding: 0; }
+.compare { border-block: 1px solid var(--line); }
+.compare[open] { padding-bottom: 1rem; }

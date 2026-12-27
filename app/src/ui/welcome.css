@@ -1,0 +1,57 @@
+/* Opening page: one action beside one working illustration */
+.welcome { min-height: 100dvh; display: grid; grid-template-rows: auto 1fr auto auto; background: var(--paper); }
+.welcome.over { outline: 3px dashed var(--act); outline-offset: -10px; }
+.welcome-top { display: flex; align-items: center; justify-content: space-between; min-height: 64px; padding: 0 var(--gutter); background: var(--frame); color: #fff; }
+.welcome-top nav { display: flex; gap: .5rem; }
+.welcome-top nav button { border-color: transparent; background: none; color: #fff; }
+.welcome-top nav button:hover { background: var(--frame-2); color: #fff; }
+.welcome-top nav button:disabled { color: var(--frame-ink); }
+.welcome-top :focus-visible { outline-color: #fff; }
+.welcome main { max-width: 1360px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: clamp(1.5rem, 4vw, 4rem); align-content: center; align-items: center; padding-block: 2rem; }
+.pitch { display: grid; gap: 1.1rem; }
+.pitch h1 { font-size: clamp(2.3rem, 4.5vw, 3.6rem); line-height: 1.04; letter-spacing: -.025em; }
+.pitch > p { max-width: 54ch; }
+.pitch > p:first-of-type { font-size: 1.13rem; }
+.pitch .hint { font-size: .93rem; }
+.working-now:empty { display: none; }
+.working-now { font-weight: 600; color: var(--act-2); }
+.problem ul:not(.plain) { margin-top: .4rem; }
+.tray { padding: 0; list-style: none; border-block: 1px solid var(--line); }
+.tray li { display: grid; grid-template-columns: 1.4rem 9.5rem minmax(0, 1fr) auto; gap: .2rem .5rem; align-items: baseline; padding: .55rem 0; }
+.tray li + li { border-top: 1px solid var(--line); }
+.tray li::before { content: ''; align-self: center; width: 12px; height: 12px; border: 1.5px dashed var(--line-2); border-radius: 50%; }
+.tray li.have::before { border: 0; background: var(--good); }
+.tray span { color: var(--ink-2); overflow-wrap: anywhere; }
+.cage { margin: 0; display: grid; border: 1.5px solid var(--ink); background: var(--paper); }
+.cage-tools { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding: .6rem; border-bottom: 1px solid var(--line); }
+.cage-tools > div { display: flex; }
+.cage-tools button + button { margin-left: -1px; border-radius: 0 var(--r) var(--r) 0; }
+.cage-tools button:first-child { border-radius: var(--r) 0 0 var(--r); }
+.cage canvas { display: block; width: 100%; }
+.cage figcaption { display: grid; gap: .2rem; padding: .8rem 1rem; border-top: 1.5px solid var(--ink); }
+.working { text-align: left; white-space: normal; font-size: 1.15rem; }
+.working strong { font-size: 1.25em; }
+.points { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); margin: 0 auto; width: 100%; max-width: 1360px; padding: 0 var(--gutter); }
+.points > div { padding: 1rem 1.5rem 1rem 0; border-top: 1.5px solid var(--ink); }
+.points dt { font: 600 1.07rem var(--din); }
+.points dd { margin: .2rem 0 0; color: var(--ink-2); max-width: 38ch; }
+.welcome footer { padding: 1rem var(--gutter) 1.5rem; max-width: 1360px; width: 100%; margin: 0 auto; color: var(--ink-2); font-size: .93rem; }
+.projects-dialog { width: min(46rem, calc(100vw - 2rem)); max-height: calc(100dvh - 3rem); padding: 1.25rem 1.5rem 1.5rem; border: 1.5px solid var(--ink); border-radius: var(--r); color: var(--ink); overflow: auto; }
+.projects-dialog::backdrop { background: rgb(16 48 59 / .55); }
+.projects-dialog header { display: flex; align-items: center; justify-content: space-between; margin-bottom: .75rem; }
+.projects-dialog h3 { margin: 1.25rem 0 .5rem; }
+.projects-dialog > p { margin-top: .75rem; }
+.projects { border-block: 1px solid var(--line); }
+.projects li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; padding: .75rem 0; }
+.projects li + li { border-top: 1px solid var(--line); }
+.projects li > div:first-child { flex: 1 1 18rem; }
+@media (max-width: 900px) {
+  .welcome main { grid-template-columns: minmax(0, 1fr); align-content: start; }
+}
+@media (max-width: 520px) {
+  .tray li { grid-template-columns: 1.4rem minmax(0, 1fr) auto; }
+  .tray li > span { grid-column: 2 / -1; grid-row: 2; }
+  .pitch .actions button { width: 100%; }
+  .welcome-top nav { gap: 0; }
+  .welcome-top nav button { padding: 0 .6rem; }
+}

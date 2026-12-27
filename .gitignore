@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.venv/
+output/
+data/
+inputs/
+references/
+*.tsbuildinfo
+__pycache__/
+*.pdf
+*.xlsx
+*.zip
+*.private.*
+.env*
+.dev.vars*
+.wrangler/
+*.log

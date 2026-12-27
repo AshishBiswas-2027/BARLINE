@@ -1,0 +1,14 @@
+{
+ "type:C1": {
+  "long": 5,
+  "short": 3,
+  "inner": "rings",
+  "evidence": []
+ },
+ "type:C2": {
+  "long": 3,
+  "short": 3,
+  "inner": "links",
+  "evidence": []
+ }
+}

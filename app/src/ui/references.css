@@ -1,0 +1,41 @@
+/* References page and the panel beside a calculation */
+.references > header { display: grid; gap: .35rem; justify-items: start; }
+.references > header p { max-width: 75ch; }
+.ref-back { display: inline-flex; align-items: center; min-height: 32px; }
+.ref-page { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+.ref-page.with-card { grid-template-columns: minmax(18rem, 2fr) minmax(0, 3fr); }
+.ref-find { min-width: 0; display: grid; gap: .6rem; align-content: start; }
+.ref-find form { display: grid; gap: .25rem; }
+.ref-find label { font-weight: 600; }
+.ref-find input[type='search'] { width: 100%; max-width: 40rem; }
+.ref-examples { display: flex; flex-wrap: wrap; gap: .3rem 1rem; color: var(--ink-2); }
+.ref-examples button.link { min-height: 24px; }
+.ref-results { display: grid; gap: .6rem; }
+.ref-hits { background: var(--paper); border: 1px solid var(--line); }
+.ref-hits:empty { display: none; }
+.ref-hits li { display: grid; gap: .1rem; justify-items: start; padding: .55rem .75rem; overflow-wrap: anywhere; }
+.ref-hits li + li { border-top: 1px solid var(--line); }
+.ref-hits li:has(> a[aria-current]) { background: var(--wash); box-shadow: inset 3px 0 var(--act); }
+.ref-hits b, .ref-card h2 b { font-family: var(--din); }
+.references .mark, .ref-panel .mark { white-space: normal; }
+.references .mark svg, .ref-panel .mark svg { flex: none; }
+.ref-card { align-self: start; min-width: 0; display: grid; gap: .75rem; padding: 1rem; background: var(--paper); border: 1px solid var(--line); border-top: 3px solid var(--act); overflow-wrap: anywhere; }
+.ref-card header { display: grid; gap: .25rem; justify-items: start; }
+.ref-card h2 { font-size: 1.3rem; }
+.ref-card dl { display: grid; grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr); gap: .4rem 1rem; margin: 0; }
+.ref-card dt { color: var(--ink-2); }
+.ref-card dd { margin: 0; max-width: 70ch; }
+.ref-card .ref-hits { border-width: 1px 0; }
+.ref-card .ref-hits li { padding-inline: 0; }
+.ref-explain { display: grid; gap: .4rem; justify-items: start; padding-top: .75rem; border-top: 1px solid var(--line); }
+.ref-panel summary small { display: inline; font-weight: 400; }
+.ref-panel > div { display: grid; gap: .6rem; padding-bottom: .9rem; overflow-wrap: anywhere; }
+.ref-panel h4 { margin-top: .3rem; }
+.ref-panel li + li { margin-top: .6rem; }
+.ref-panel .notes li + li { margin-top: .2rem; }
+.ref-panel .ref-not-here { color: var(--high); font-weight: 600; }
+@media (max-width: 860px) {
+  .ref-page.with-card { grid-template-columns: minmax(0, 1fr); }
+  .ref-page.with-card .ref-card { order: -1; }
+}
+@media (max-width: 520px) { .ref-card dl { grid-template-columns: minmax(0, 1fr); gap: 0; } .ref-card dd { margin-bottom: .5rem; } }

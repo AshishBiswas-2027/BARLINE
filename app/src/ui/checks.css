@@ -1,0 +1,62 @@
+/* Engineering checks */
+.checks-page > header { display: grid; gap: .35rem; }
+.checks-page > header p { max-width: 80ch; }
+.checks-page .lead { font: 600 1.12rem/1.3 var(--din); }
+.checks-page header .num { white-space: nowrap; }
+.checks-page section { display: grid; gap: .4rem; min-width: 0; }
+.findings { padding: 0; list-style: none; border-block: 1px solid var(--line); }
+.findings > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 1rem; align-items: start; padding-right: .8rem; scroll-margin: 1rem; }
+.findings > li + li { border-top: 1px solid var(--line); }
+.findings h3 { font-size: 1rem; }
+.findings h3 button { width: 100%; min-height: 44px; display: flex; align-items: flex-start; justify-content: flex-start; gap: .55rem; padding: .55rem .3rem .55rem .8rem; border: 0; background: none; font: 600 1rem/1.3 var(--din); text-align: left; white-space: normal; }
+.findings h3 button:hover { text-decoration: underline; text-underline-offset: 2px; }
+.findings h3 button:focus-visible { outline-offset: -2px; }
+.findings h3 small { margin-top: .15rem; font-family: var(--text); line-height: 1.4; max-width: 90ch; }
+.findings .turn { color: var(--ink-2); }
+.findings .outcome { padding-top: .6rem; text-align: right; }
+.findings .not-evaluated .outcome { color: var(--ink-2); }
+.finding { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr); gap: .7rem; margin-left: .8rem; padding: .2rem 0 1rem 1.35rem; }
+.finding .actions { padding-top: .2rem; }
+.finding .peers td small { max-width: 60ch; }
+
+/* Where the steel is */
+.breakdowns { display: grid; grid-template-columns: minmax(0, 1fr); gap: .8rem; padding: .3rem 0 .8rem; }
+.breakdown { background: var(--paper); table-layout: auto; }
+.breakdown th, .breakdown td { vertical-align: middle; }
+.breakdown tbody th, .breakdown td:not(.track):not(.num) { white-space: nowrap; }
+.breakdown .track { width: 45%; min-width: 5rem; }
+.breakdown .track div { display: flex; align-items: center; height: 14px; }
+.breakdown i { display: block; height: 100%; font-style: normal; }
+.breakdown i.drawn, .legend .drawn::before { background: var(--act); }
+.breakdown i.guessed, .legend .guessed::before { border: 1px solid var(--act); background: repeating-linear-gradient(135deg, var(--act) 0 2px, var(--paper) 2px 6px); }
+.breakdown i.unknown, .legend .unknown::before { border: 1px dashed var(--high); background: var(--paper); }
+.breakdown i.unknown { flex: none; width: 16px; margin-left: 3px; color: var(--high); font: 600 .72rem/12px var(--din); text-align: center; }
+.legend { display: flex; flex-wrap: wrap; gap: .2rem 1.2rem; padding: 0; list-style: none; color: var(--ink-2); }
+.legend li { display: flex; align-items: center; gap: .4rem; }
+.legend li::before { content: ''; width: 18px; height: 11px; }
+
+/* BOQ filters */
+.where { background: none; }
+.filters select.type { max-width: 13rem; }
+.subtotal { padding: .45rem .7rem; background: var(--wash); border-left: 3px solid var(--act); }
+.only { color: var(--ink-2); }
+.members button.link { font: inherit; }
+.members .group th button.link { font-weight: 600; }
+.source { padding-bottom: .35rem; }
+/* The detail panel takes a third of a laptop screen; the position stands in its heading. */
+.with-detail .members th, .with-detail .members td { padding-inline: .4rem; }
+.with-detail .members td.num, .with-detail .members th.num { min-width: 0; }
+
+@media (max-width: 520px) {
+  .findings > li { grid-template-columns: minmax(0, 1fr); padding-right: 0; }
+  .findings .outcome { padding: 0 .8rem .6rem 2.05rem; display: flex; gap: .8rem; text-align: left; }
+  .finding { margin-left: 0; padding: .2rem .8rem 1rem; }
+  .finding .brief div { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .breakdown thead { display: none; }
+  .breakdown, .breakdown tbody, .breakdown caption { display: block; }
+  .breakdown tr { display: flex; flex-wrap: wrap; gap: 0 1rem; padding: .4rem .6rem; border-bottom: 1px solid var(--line); }
+  .breakdown tbody tr > * { padding: .1rem 0; border: 0; }
+  .breakdown .track { order: 5; width: 100%; }
+  .breakdown td[data-label]::before { content: attr(data-label) ': '; color: var(--ink-2); font-family: var(--text); }
+  .filters select.type { max-width: 10rem; }
+}
